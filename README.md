@@ -152,6 +152,64 @@ The application uses three main database tables:
 
 A test database backup is provided in the `database/` directory.
 
+## API Testing Evidence
+
+The Attendify REST API was tested using Hoppscotch to verify the functionality, reliability and security of the backend services. The tests cover participant registration, authentication, profile retrieval, workshop management, enrolment, attendance access control and session handling.
+
+### Figure 4.1: Successful Participant Registration
+
+![Figure 4.1](screenshots/api_testing/Figure_4.1_Registration_API.png)
+
+This test demonstrates that a new participant can successfully register through the registration API. The server validates the submitted information and returns a successful registration response.
+
+### Figure 4.2: Successful Participant Login
+
+![Figure 4.2](screenshots/api_testing/Figure_4.2_Login_API.png)
+
+This test verifies that registered participants can authenticate using valid login credentials. The API returns the participant information after successful authentication.
+
+### Figure 4.3: Successful User Profile Retrieval
+
+![Figure 4.3](screenshots/api_testing/Figure_4.3_Profile_API.png)
+
+This test demonstrates that an authenticated participant can retrieve their profile information through the profile API.
+
+### Figure 4.4: Successful Retrieval of Available Workshops
+
+![Figure 4.4](screenshots/api_testing/Figure_4.4_Workshop_List_API.png)
+
+This test verifies that the workshop listing API successfully retrieves and displays available workshop information from the database.
+
+### Figure 4.5: Retrieval of Enrolled Workshops and Certificate Eligibility
+
+![Figure 4.5](screenshots/api_testing/Figure_4.5_My_Workshops_API.png)
+
+This test demonstrates that participants can retrieve their enrolled workshops, attendance status and certificate eligibility information.
+
+### Figure 4.6: Rejection of Duplicate Workshop Enrolment
+
+![Figure 4.6](screenshots/api_testing/Figure_4.6_Duplicate_Enrolment.png)
+
+This test verifies the duplicate-enrolment validation rule. The API rejects a request when a participant attempts to enrol in a workshop they have already joined.
+
+### Figure 4.7: Rejection of Unauthorised Attendance Verification
+
+![Figure 4.7](screenshots/api_testing/Figure_4.7_Admin_Access_Control.png)
+
+This test demonstrates role-based access control. A participant attempting to access the administrator-only attendance verification API receives a 403 Forbidden response.
+
+### Figure 4.8: Successful User Logout
+
+![Figure 4.8](screenshots/api_testing/Figure_4.8_Logout_API.png)
+
+This test verifies that an authenticated user can successfully log out, ending their active session.
+
+### Figure 4.9: Rejection of an Invalid Session
+
+![Figure 4.9](screenshots/api_testing/Figure_4.9_Invalid_Session.png)
+
+This test confirms that the API rejects requests containing an invalid session, preventing unauthenticated access to protected resources.
+
 ## Deployment
 
 **Live Application:** https://attendify.noconfig.online
