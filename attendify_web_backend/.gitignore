@@ -1,0 +1,32 @@
+.env
+.data/
+node_modules/
+.noconfig/
+
+# Android generated files
+**/.gradle/
+**/local.properties
+
+# Flutter generated files
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Private configuration and databases
+**/api/config/database.php
+**/.data/
+*.sqlite
+*.sqlite3
+*.db
+
+# Temporary archives
+*.zip
+
+# Android signing files
+**/key.properties
+*.jks
+*.keystore
+
+# IDE settings
+.idea/
