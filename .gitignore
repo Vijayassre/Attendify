@@ -61,3 +61,5 @@ attendify_app/windows/
 
 # Allow Attendify test database for assignment submission
 !database/workshop_backup_2026-12-28.sqlite
+
+!**/api/config/database.example.php
