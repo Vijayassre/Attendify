@@ -1,0 +1,38 @@
+# Flutter generated files
+**/.dart_tool/
+**/build/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+
+# IDE files
+.idea/
+**/*.iml
+
+# Android private files
+**/local.properties
+**/key.properties
+**/*.jks
+**/*.keystore
+
+# Database files and backups
+*.sqlite
+*.sqlite3
+*.db
+
+# Private configuration
+.env
+.env.*
+**/api/config/database.php
+
+# Generated deployed Flutter web files
+/attendify/attendify/app/
+/attendify/attendify/assets/
+/attendify/attendify/canvaskit/
+/attendify/attendify/flutter.js
+/attendify/attendify/flutter_bootstrap.js
+/attendify/attendify/flutter_service_worker.js
+/attendify/attendify/main.dart.js
+/attendify/attendify/manifest.json
+/attendify/attendify/version.json
+/attendify/attendify/favicon.png
+/attendify/attendify/icons/

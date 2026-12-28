@@ -1,0 +1,28 @@
+# Flutter generated files
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Temporary files
+workshops.zip
+*.sqlite
+*.sqlite3
+*.db
+
+# Private configuration
+.env
+.env.*
+api/config/database.php
+
+# IDE
+.idea/
+
+# Database backups
+*.sqlite
+*.sqlite3
+*.db
+
+# ZIP archives
+*.zip

@@ -1,0 +1,60 @@
+# IDE
+.idea/
+*.iml
+
+# Flutter generated files
+**/.dart_tool/
+**/build/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+
+# Local configuration
+.env
+.env.*
+**/local.properties
+**/key.properties
+*.jks
+*.keystore
+
+# Private databases
+**/.data/
+**/*.sqlite
+**/*.sqlite3
+**/*.db
+
+# PHP private configuration
+**/api/config/database.php
+
+# Temporary archives
+*.zip
+
+# IDE files
+.idea/
+*.iml
+
+# Flutter generated files
+**/.dart_tool/
+**/build/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+
+# Android Gradle cache
+**/.gradle/
+
+# Other platforms not required for this submission
+attendify_app/ios/
+attendify_app/macos/
+attendify_app/windows/
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Private configuration
+.env
+.env.*
+**/api/config/database.php
+
+# Temporary archives
+*.zip
