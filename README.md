@@ -210,6 +210,28 @@ This test verifies that an authenticated user can successfully log out, ending t
 
 This test confirms that the API rejects requests containing an invalid session, preventing unauthenticated access to protected resources.
 
+## UI State Testing Evidence
+
+The Attendify application was tested under different UI conditions to verify its responsiveness and error handling.
+
+### Figure 5.1: Loading Indicator While Retrieving Workshop Information
+
+![Figure 5.1](screenshots/ui_testing/loading_state.png)
+
+This screenshot demonstrates that the application displays a loading indicator while retrieving workshop information from the backend server.
+
+### Figure 5.2: Network Error Handling When Server Connection Fails
+
+![Figure 5.2](screenshots/ui_testing/network_error_state.png)
+
+This screenshot demonstrates that the application displays an error message when the server cannot be reached due to a network connection failure.
+
+### Figure 5.3: Empty State When No Workshop Enrolments Exist
+
+![Figure 5.3](screenshots/ui_testing/empty_state.png)
+
+This screenshot demonstrates that the application displays an appropriate message when a participant has not enrolled in any workshops.
+
 ## Deployment
 
 **Live Application:** https://attendify.noconfig.online
