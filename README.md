@@ -238,6 +238,12 @@ This screenshot demonstrates that the application displays an appropriate messag
 
 **GitHub Repository:** https://github.com/Vijayassre/Attendify
 
+## Demonstration Video
+
+The video below demonstrates the Attendify Workshop Attendance and Certificate Management System, including the participant and administrator workflows, API communication, and SQLite database operations.
+
+**[Watch Attendify Demonstration Video](https://youtu.be/Jh-n_1pbTfU)**
+
 ## Security Notes
 
 - The actual database configuration file is excluded from GitHub.
