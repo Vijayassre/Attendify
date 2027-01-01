@@ -238,6 +238,18 @@ This screenshot demonstrates that the application displays an appropriate messag
 
 **GitHub Repository:** https://github.com/Vijayassre/Attendify
 
+## Demo Login Credentials
+
+Use the following accounts to test Attendify.
+
+| Role | Email | Password |
+|---|---|---|
+| Admin | admin@gmail.com | `Admin@12345` |
+| Participant 1 | vj@gmail.com | `Part@12345` |
+| Participant 2 | ssre@gmail.com | `Ssre@12345` |
+
+**Note:** For demonstration and testing purposes only.
+
 ## Demonstration Video
 
 The video below demonstrates the Attendify Workshop Attendance and Certificate Management System, including the participant and administrator workflows, API communication, and SQLite database operations.
